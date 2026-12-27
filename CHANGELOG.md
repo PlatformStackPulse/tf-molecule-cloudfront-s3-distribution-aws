@@ -1,6 +1,23 @@
 # Changelog
 
 
+<a name="v1.3.1-fix-release-tag-references.12"></a>
+## [v1.3.1-fix-release-tag-references.12](https://github.com/PlatformStackPulse/Terraform-module-base-template/compare/v1.3.0...v1.3.1-fix-release-tag-references.12) (2026-12-27)
+
+### Bug Fixes
+
+- pin atoms to release tags ([72fc15f](https://github.com/PlatformStackPulse/Terraform-module-base-template/commit/72fc15f3b60670722bd569bbaa5a29ec9602266f))
+
+
+<a name="v1.3.0"></a>
+## [v1.3.0](https://github.com/PlatformStackPulse/Terraform-module-base-template/compare/v1.2.1-fix-ci-docs-drift.9...v1.3.0) (2026-07-27)
+
+### Documentation
+
+- regenerate README with terraform-docs v0.19.0 ([#1](https://github.com/PlatformStackPulse/Terraform-module-base-template/issues/1)) ([3c4e03e](https://github.com/PlatformStackPulse/Terraform-module-base-template/commit/3c4e03e8b93121f60b0b6f279b003725ee74847c))
+- **changelog:** update CHANGELOG.md [skip ci] ([75430fe](https://github.com/PlatformStackPulse/Terraform-module-base-template/commit/75430feb5284e1d82d74deb6a2f0cdd0937b3500))
+
+
 <a name="v1.2.1-fix-ci-docs-drift.9"></a>
 ## [v1.2.1-fix-ci-docs-drift.9](https://github.com/PlatformStackPulse/Terraform-module-base-template/compare/v1.2.0...v1.2.1-fix-ci-docs-drift.9) (2026-07-27)
 
