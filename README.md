@@ -24,7 +24,7 @@ Terraform molecule that provisions a private-origin CloudFront distribution in f
 
 ```hcl
 module "cdn" {
-  source = "git::https://github.com/PlatformStackPulse/tf-molecule-cloudfront-s3-distribution-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-molecule-cloudfront-s3-distribution-aws.git?ref=v1.3.1"
 
   namespace   = "psp"
   environment = "prod"
@@ -63,9 +63,9 @@ No providers.
 
 | Name | Source | Version |
 |------|--------|---------|
-| <a name="module_cache_policy"></a> [cache\_policy](#module\_cache\_policy) | git::https://github.com/PlatformStackPulse/tf-atom-cloudfront-cache-policy-aws.git | 9b6bd5b251dab14c709299b49aba2bbd55e7a77a |
-| <a name="module_distribution"></a> [distribution](#module\_distribution) | git::https://github.com/PlatformStackPulse/tf-atom-cloudfront-distribution-aws.git | 9126c18 |
-| <a name="module_oac"></a> [oac](#module\_oac) | git::https://github.com/PlatformStackPulse/tf-atom-cloudfront-oac-aws.git | 6f7ccaad2fbc85f14a02f2c27a34216ca5dc2f3f |
+| <a name="module_cache_policy"></a> [cache\_policy](#module\_cache\_policy) | git::https://github.com/PlatformStackPulse/tf-atom-cloudfront-cache-policy-aws.git | v1.1.0 |
+| <a name="module_distribution"></a> [distribution](#module\_distribution) | git::https://github.com/PlatformStackPulse/tf-atom-cloudfront-distribution-aws.git | v1.3.0 |
+| <a name="module_oac"></a> [oac](#module\_oac) | git::https://github.com/PlatformStackPulse/tf-atom-cloudfront-oac-aws.git | v1.1.0 |
 | <a name="module_this"></a> [this](#module\_this) | git::https://github.com/PlatformStackPulse/tf-label.git | v1.0.0 |
 
 ### Resources
