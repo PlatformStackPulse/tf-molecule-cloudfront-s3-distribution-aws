@@ -1,6 +1,6 @@
 # Molecule: CloudFront S3 Distribution with OAC
 module "oac" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-cloudfront-oac-aws.git?ref=6f7ccaad2fbc85f14a02f2c27a34216ca5dc2f3f"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-cloudfront-oac-aws.git?ref=v1.1.0"
 
   context          = module.this.context
   origin_type      = "s3"
@@ -9,7 +9,7 @@ module "oac" {
 }
 
 module "cache_policy" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-cloudfront-cache-policy-aws.git?ref=9b6bd5b251dab14c709299b49aba2bbd55e7a77a"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-cloudfront-cache-policy-aws.git?ref=v1.1.0"
 
   context               = module.this.context
   comment               = "Cache policy for S3 origin"
@@ -24,7 +24,7 @@ module "cache_policy" {
 }
 
 module "distribution" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-cloudfront-distribution-aws.git?ref=9126c18"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-cloudfront-distribution-aws.git?ref=v1.3.0"
 
   context              = module.this.context
   distribution_enabled = true
